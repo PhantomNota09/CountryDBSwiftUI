@@ -10,16 +10,6 @@ A simple iOS app that displays a list of countries with their capitals, regions,
 - Async/await for network calls
 - Protocol-oriented architecture for testability
 
-## Screenshots
-
-*(Add your app screenshots here)*
-
-## Requirements
-
-- iOS 17.0+
-- Xcode 15.0+
-- Swift 5.9+
-
 ## API
 
 The app uses a public REST API to fetch country data: https://gist.githubusercontent.com/peymano-wmt/32dcb892b06648910ddd40406e37fdab/raw/db25946fd77c5873b0303b858e861ce724e0dcd0/countries.json
